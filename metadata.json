@@ -1,0 +1,6 @@
+{
+  "name": "QuantFlow L2",
+  "description": "Institutional orderflow, footprint, liquidity heatmap, and microstructure signal engine with live Binance L2 feeds and a high-fidelity LOB simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
